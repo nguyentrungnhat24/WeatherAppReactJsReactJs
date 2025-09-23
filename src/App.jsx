@@ -1,15 +1,15 @@
-import React, { useEffect } from 'react';
-import { useWeather } from './hooks/useWeather';
-import CitySearch from './components/CitySearch';
-import CurrentWeather from './components/CurrentWeather';
-import WeatherForecast from './components/WeatherForecast';
-import LoadingSpinner from './components/LoadingSpinner';
-import ErrorMessage from './components/ErrorMessage';
-import PWAInstallPrompt from './components/PWAInstallPrompt';
-import OfflineIndicator from './components/OfflineIndicator';
-import PWAInfo from './components/PWAInfo';
-import APIKeyWarning from './components/APIKeyWarning';
-import './App.css';
+import React, { useEffect } from "react";
+import { useWeather } from "./hooks/useWeather";
+import CitySearch from "./components/CitySearch";
+import CurrentWeather from "./components/CurrentWeather";
+import WeatherForecast from "./components/WeatherForecast";
+import LoadingSpinner from "./components/LoadingSpinner";
+import ErrorMessage from "./components/ErrorMessage";
+import PWAInstallPrompt from "./components/PWAInstallPrompt";
+import OfflineIndicator from "./components/OfflineIndicator";
+import PWAInfo from "./components/PWAInfo";
+import APIKeyWarning from "./components/APIKeyWarning";
+import "./App.css";
 
 function App() {
   const {
@@ -20,26 +20,27 @@ function App() {
     location,
     getWeatherByCity,
     getCurrentLocationWeather,
-    clearError
+    clearError,
   } = useWeather();
 
   // Load weather for Hanoi by default
   useEffect(() => {
     if (!weather && !loading) {
-      getWeatherByCity('Hà Nội');
+      getWeatherByCity("Hà Nội");
     }
   }, [weather, loading, getWeatherByCity]);
 
   // Register service worker for PWA
   useEffect(() => {
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js')
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker
+          .register("/sw.js")
           .then((registration) => {
-            console.log('SW registered: ', registration);
+            console.log("SW registered: ", registration);
           })
           .catch((registrationError) => {
-            console.log('SW registration failed: ', registrationError);
+            console.log("SW registration failed: ", registrationError);
           });
       });
     }
@@ -51,7 +52,9 @@ function App() {
         {/* Header */}
         <header className="text-center mb-8">
           <h1 className="text-4xl font-bold text-white mb-2">🌤️ Weather App</h1>
-          <p className="text-white text-opacity-90">Ứng dụng thời tiết với hỗ trợ offline</p>
+          <p className="text-white text-opacity-90">
+            Ứng dụng thời tiết với hỗ trợ offline
+          </p>
         </header>
 
         {/* API Key Warning */}
@@ -67,10 +70,7 @@ function App() {
         {/* Error Message */}
         {error && (
           <div className="mb-6">
-            <ErrorMessage
-              message={error}
-              onRetry={clearError}
-            />
+            <ErrorMessage message={error} onRetry={clearError} />
           </div>
         )}
 
@@ -95,7 +95,7 @@ function App() {
         {/* Footer */}
         <footer className="text-center mt-12 text-white text-opacity-75">
           <p className="text-sm">
-            Dữ liệu từ{' '}
+            Dữ liệu từ{" "}
             <a
               href="https://openweathermap.org"
               target="_blank"

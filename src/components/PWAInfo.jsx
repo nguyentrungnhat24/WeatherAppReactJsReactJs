@@ -104,9 +104,9 @@ const PWAInfo = () => {
               <div className="mt-6 pt-6 border-t border-gray-200">
                 <p className="text-sm text-gray-500 text-center">
                   Dữ liệu từ{' '}
-                  <a 
-                    href="https://openweathermap.org" 
-                    target="_blank" 
+                  <a
+                    href="https://openweathermap.org"
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-600 hover:underline"
                   >

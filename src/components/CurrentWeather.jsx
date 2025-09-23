@@ -59,30 +59,30 @@ const CurrentWeather = ({ weather, location }) => {
                         className="w-20 h-20"
                     />
                 </div>
-                <div className="text-6xl font-light mb-2">{formatTemperature(temp)}</div>
-                <div className="text-xl font-medium mb-1">{getWeatherDescription(weatherIcon)}</div>
-                <div className="text-sm opacity-90">
+                <div className="text-5xl sm:text-6xl font-light mb-2">{formatTemperature(temp)}</div>
+                <div className="text-lg sm:text-xl font-medium mb-1">{getWeatherDescription(weatherIcon)}</div>
+                <div className="text-xs sm:text-sm opacity-90">
                     Cảm giác như {formatTemperature(feelsLike)}
                 </div>
             </div>
 
             {/* Date and time */}
             <div className="relative z-10 text-center mb-6">
-                <div className="text-lg">{formatDate(weather.dt)}</div>
-                <div className="text-sm opacity-90">{formatTime(weather.dt)}</div>
+                <div className="text-base sm:text-lg">{formatDate(weather.dt)}</div>
+                <div className="text-xs sm:text-sm opacity-90">{formatTime(weather.dt)}</div>
             </div>
 
             {/* Weather details grid */}
-            <div className="relative z-10 grid grid-cols-2 gap-4">
+            <div className="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4">
                 {/* Humidity */}
-                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-4 text-center">
+                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-3 sm:p-4 text-center">
                     <Droplets className="w-6 h-6 mx-auto mb-2 opacity-90" />
                     <div className="text-sm opacity-90">Độ ẩm</div>
                     <div className="text-lg font-semibold">{humidity}%</div>
                 </div>
 
                 {/* Wind */}
-                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-4 text-center">
+                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-3 sm:p-4 text-center">
                     <Wind className="w-6 h-6 mx-auto mb-2 opacity-90" />
                     <div className="text-sm opacity-90">Gió</div>
                     <div className="text-lg font-semibold">{formatWindSpeed(windSpeed)}</div>
@@ -90,14 +90,14 @@ const CurrentWeather = ({ weather, location }) => {
                 </div>
 
                 {/* Pressure */}
-                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-4 text-center">
+                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-3 sm:p-4 text-center">
                     <Thermometer className="w-6 h-6 mx-auto mb-2 opacity-90" />
                     <div className="text-sm opacity-90">Áp suất</div>
                     <div className="text-lg font-semibold">{pressure} hPa</div>
                 </div>
 
                 {/* Visibility */}
-                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-4 text-center">
+                <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-xl p-3 sm:p-4 text-center">
                     <Eye className="w-6 h-6 mx-auto mb-2 opacity-90" />
                     <div className="text-sm opacity-90">Tầm nhìn</div>
                     <div className="text-lg font-semibold">{Math.round(visibility / 1000)} km</div>
@@ -105,7 +105,7 @@ const CurrentWeather = ({ weather, location }) => {
             </div>
 
             {/* Sunrise/Sunset */}
-            <div className="relative z-10 flex justify-center mt-6 space-x-8">
+            <div className="relative z-10 flex justify-center mt-6 space-x-6 sm:space-x-8">
                 <div className="text-center">
                     <Sunrise className="w-5 h-5 mx-auto mb-1 opacity-90" />
                     <div className="text-sm opacity-90">Mặt trời mọc</div>
