@@ -2,28 +2,28 @@
 
 Một ứng dụng thời tiết đẹp được xây dựng với React và Vite, hỗ trợ hoàn toàn offline và có thể cài đặt như một ứng dụng native.
 
-## ✨ Tính năng
+## Tính năng
 
-### 🎯 Tính năng chính
+### Tính năng chính
 - **Thời tiết hiện tại**: Hiển thị thông tin chi tiết về thời tiết hiện tại
 - **Dự báo 5 ngày**: Dự báo thời tiết cho 5 ngày tới với thông tin chi tiết
 - **Tìm kiếm thành phố**: Tìm kiếm thời tiết theo tên thành phố
 - **Vị trí hiện tại**: Tự động lấy thời tiết theo vị trí GPS
 - **Giao diện đẹp**: UI/UX hiện đại và responsive
 
-### 📱 Progressive Web App (PWA)
+### Progressive Web App (PWA)
 - **Cài đặt offline**: Có thể cài đặt như ứng dụng native
 - **Hoạt động offline**: Hoạt động hoàn toàn khi không có internet
 - **Cache thông minh**: Tự động cache dữ liệu và assets
 - **Thông báo**: Hiển thị trạng thái kết nối mạng
 - **Responsive**: Tối ưu cho mọi thiết bị
 
-### 🌍 Hỗ trợ đa ngôn ngữ
+### Hỗ trợ đa ngôn ngữ
 - Giao diện tiếng Việt
 - Dữ liệu thời tiết bằng tiếng Việt
 - Mô tả thời tiết bằng tiếng Việt
 
-## 🚀 Cài đặt và chạy
+## Cài đặt và chạy
 
 ### Yêu cầu hệ thống
 - Node.js 16+ 
@@ -163,23 +163,3 @@ const popularCities = ['Hà Nội', 'TP. Hồ Chí Minh', 'Đà Nẵng', 'Nha Tr
 - Chạy lại `npm run dev`
 - Kiểm tra PostCSS configuration
 
-## 📄 License
-
-MIT License - Xem file LICENSE để biết thêm chi tiết.
-
-## 🤝 Contributing
-
-Mọi đóng góp đều được chào đón! Vui lòng:
-1. Fork project
-2. Tạo feature branch
-3. Commit changes
-4. Push to branch
-5. Tạo Pull Request
-
-## 📞 Support
-
-Nếu có vấn đề gì, vui lòng tạo issue trên GitHub hoặc liên hệ qua email.
-
----
-
-**Lưu ý**: Đây là project demo, trong môi trường production cần thêm các tính năng bảo mật và tối ưu hóa khác.
