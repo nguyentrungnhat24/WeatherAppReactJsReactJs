@@ -1,5 +1,7 @@
 # 🌤️ Weather App - Progressive Web App
 
+Tên sinh viên: Nguyễn Trung Nhật -22IT206
+
 Một ứng dụng thời tiết đẹp được xây dựng với React và Vite, hỗ trợ hoàn toàn offline và có thể cài đặt như một ứng dụng native.
 
 ## Tính năng
